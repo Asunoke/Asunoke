@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=121413&height=180&section=header&text=ASUNOKE&fontSize=64&fontColor=F4F3EF&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20SYSTEMS%20%26%20FULL-STACK%20DEVELOPMENT&descSize=13&descAlignY=68&descColor=3DA77C" width="100%" alt="Asunoke profile banner"/>
+  <img src="https://private-user-images.githubusercontent.com/142141276/404007891-39cbe2a0-d53d-4033-b783-a7a5f416cb2a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTU4MDM0MTMsIm5iZiI6MTc5NTgwMzExMywicGF0aCI6Ii8xNDIxNDEyNzYvNDA0MDA3ODkxLTM5Y2JlMmEwLWQ1M2QtNDAzMy1iNzgzLWE3YTVmNDE2Y2IyYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEyN1QxODExNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYWY2ODNkZjE4ZTNlMDUwN2I4MDE5MmQyMzQzMTJhZjE2OGYzMzRmMDlkN2FlNTA0ZjYwYzUyMmFlODViZWY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.BvQabU3CdMSQCvSZ83iqVpB6Y7JSUlcFD0_7D915pEs" width="100%" alt="Asunoke profile banner"/>
 
   <h3>Engineering software. Building what comes next.</h3>
 
